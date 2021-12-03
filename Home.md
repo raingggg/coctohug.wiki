@@ -1,49 +1,50 @@
 Welcome to the coctohug wiki! Please click below links to find manauals with your local language.
 
-[English](https://github.com/raingggg/coctohug/docs/wiki/wiki_en.md)
 
-[العربية](https://github.com/raingggg/coctohug/docs/wiki/wiki_ar.md)
+[English](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_en.md)
 
-[Bulgarian](https://github.com/raingggg/coctohug/docs/wiki/wiki_bg.md)
+[العربية](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ar.md)
 
-[Catalan](https://github.com/raingggg/coctohug/docs/wiki/wiki_ca.md)
+[Bulgarian](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_bg.md)
 
-[Deutsch](https://github.com/raingggg/coctohug/docs/wiki/wiki_de.md)
+[Catalan](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ca.md)
 
-[Español](https://github.com/raingggg/coctohug/docs/wiki/wiki_es.md)
+[Deutsch](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_de.md)
 
-[زبان فارسی](https://github.com/raingggg/coctohug/docs/wiki/wiki_fa.md)
+[Español](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_es.md)
 
-[Français](https://github.com/raingggg/coctohug/docs/wiki/wiki_fr.md)
+[زبان فارسی](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_fa.md)
 
-[Galego](https://github.com/raingggg/coctohug/docs/wiki/wiki_gl.md)
+[Français](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_fr.md)
 
-[Indonesian](https://github.com/raingggg/coctohug/docs/wiki/wiki_id.md)
+[Galego](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_gl.md)
 
-[Italiano](https://github.com/raingggg/coctohug/docs/wiki/wiki_it.md)
+[Indonesian](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_id.md)
 
-[日本語](https://github.com/raingggg/coctohug/docs/wiki/wiki_ja.md)
+[Italiano](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_it.md)
 
-[한국어](https://github.com/raingggg/coctohug/docs/wiki/wiki_ko.md)
+[日本語](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ja.md)
 
-[Português do Brasil](https://github.com/raingggg/coctohug/docs/wiki/wiki_pt.md)
+[한국어](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ko.md)
 
-[limba română](https://github.com/raingggg/coctohug/docs/wiki/wiki_ro.md)
+[Português do Brasil](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_pt.md)
 
-[Русский](https://github.com/raingggg/coctohug/docs/wiki/wiki_ru.md)
+[limba română](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ro.md)
 
-[Serbian](https://github.com/raingggg/coctohug/docs/wiki/wiki_sr.md)
+[Русский](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_ru.md)
 
-[Thai](https://github.com/raingggg/coctohug/docs/wiki/wiki_th.md)
+[Serbian](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_sr.md)
 
-[Tagalog (Filipino)](https://github.com/raingggg/coctohug/docs/wiki/wiki_tl.md)
+[Thai](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_th.md)
 
-[Türkçe](https://github.com/raingggg/coctohug/docs/wiki/wiki_tr.md)
+[Tagalog (Filipino)](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_tl.md)
 
-[Українська](https://github.com/raingggg/coctohug/docs/wiki/wiki_uk.md)
+[Türkçe](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_tr.md)
 
-[Vietnamese](https://github.com/raingggg/coctohug/docs/wiki/wiki_vi.md)
+[Українська](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_uk.md)
 
-[简体中文](https://github.com/raingggg/coctohug/docs/wiki/wiki_zh-CN.md)
+[Vietnamese](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_vi.md)
 
-[繁體中文](https://github.com/raingggg/coctohug/docs/wiki/wiki_zh-TW.md)
+[简体中文](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_zh-CN.md)
+
+[繁體中文](https://github.com/raingggg/coctohug/blob/main/docs/wiki/wiki_zh-TW.md)
